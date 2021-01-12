@@ -47,6 +47,6 @@ Operand type notation used in this document:
 | CLOSE | Int... | Closes locals (at the end of scopes). |
 | CONDITIONAL | Condition (IR), True Branch (IR), False Branch (IR) | Conditional Expression |
 | LOOP | Statements (IR[]) | Loop |
-| IF | Condition (IR), True Branch (IR), False Branch (IR) | If Statement |
+| IF | Condition (IR), True Branch (IR[]), False Branch (IR[]) | If Statement |
 | BREAK | None | Break Statement |
-| CLOSURE | None | Gets a closure value |
+| CLOSURE | Index into prototype table (Int) | Gets a closure value |
